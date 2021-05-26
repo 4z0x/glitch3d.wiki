@@ -1,7 +1,7 @@
 # Chip
 * Implement spiral algorithm
 * Update the Jupyter notebook to display an overlay heatmap based on results (success vs failures vs mutes)
-* Implement "volume" algorithm (displacement in Z for EMFI)
+* Implement "volume" algorithm (displacement in Z)
 
 # Printer
 * Create configuration profile for printer to avoid setting limits each run
